@@ -1,4 +1,4 @@
-### Hi there, I'm Anitha Kotari 👋
+### Hi there, I'm Kotari Anitha👋
 
 Final-year **B.Tech ECE** student at Dhanekula Institute of Engineering and Technology, Vijayawada | Currently training with **Calibo AI Academy**.
 
