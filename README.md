@@ -17,5 +17,5 @@ I'm focused on building strong fundamentals and practical, real-world solutions 
 - **Tools:** Git, GitHub, Google Cloud, VS Code
 
 #### 📫 Connect with Me
-- **LinkedIn:** [Add your LinkedIn profile link here]
-- **Email:** [Add your email here]
+- **LinkedIn:** https://www.linkedin.com/in/anitha-kotari-90062a309/
+- **Email:** anithakotari62@gmail.com
